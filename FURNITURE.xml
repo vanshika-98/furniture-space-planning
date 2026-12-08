@@ -1,0 +1,91 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<SpacePlanner>
+
+    <Website>
+        <Name>SpacePlanner</Name>
+        <Tagline>Design Your Dream Space</Tagline>
+        <Description>
+            A smart website to plan rooms and arrange furniture.
+        </Description>
+    </Website>
+
+    <Rooms>
+
+        <Room id="R1">
+            <Name>Living Room</Name>
+            <Length unit="feet">15</Length>
+            <Width unit="feet">12</Width>
+            <Color>Light Beige</Color>
+        </Room>
+
+        <Room id="R2">
+            <Name>Bedroom</Name>
+            <Length unit="feet">12</Length>
+            <Width unit="feet">10</Width>
+            <Color>Pastel Blue</Color>
+        </Room>
+
+        <Room id="R3">
+            <Name>Kitchen</Name>
+            <Length unit="feet">10</Length>
+            <Width unit="feet">8</Width>
+            <Color>White</Color>
+        </Room>
+
+    </Rooms>
+
+    <Furniture>
+
+        <Item id="F1">
+            <Name>Sofa</Name>
+            <Category>Living Room</Category>
+            <Length unit="feet">7</Length>
+            <Width unit="feet">3</Width>
+            <Price currency="INR">25000</Price>
+        </Item>
+
+        <Item id="F2">
+            <Name>Bed</Name>
+            <Category>Bedroom</Category>
+            <Length unit="feet">6.5</Length>
+            <Width unit="feet">5</Width>
+            <Price currency="INR">30000</Price>
+        </Item>
+
+        <Item id="F3">
+            <Name>Dining Table</Name>
+            <Category>Dining Room</Category>
+            <Length unit="feet">5</Length>
+            <Width unit="feet">3</Width>
+            <Price currency="INR">12000</Price>
+        </Item>
+
+        <Item id="F4">
+            <Name>Wardrobe</Name>
+            <Category>Bedroom</Category>
+            <Length unit="feet">4</Length>
+            <Width unit="feet">2</Width>
+            <Price currency="INR">18000</Price>
+        </Item>
+
+        <Item id="F5">
+            <Name>Study Table</Name>
+            <Category>Study Room</Category>
+            <Length unit="feet">4</Length>
+            <Width unit="feet">2</Width>
+            <Price currency="INR">8000</Price>
+        </Item>
+
+    </Furniture>
+
+    <Features>
+        <Feature>Room Dimension Calculator</Feature>
+        <Feature>Furniture Selection</Feature>
+        <Feature>Room Layout Preview</Feature>
+        <Feature>Budget Estimator</Feature>
+        <Feature>Responsive Design</Feature>
+    </Features>
+
+</SpacePlanner>

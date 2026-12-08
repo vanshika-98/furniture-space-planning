@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Furniture | SpacePlanner</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<nav>
+  <a class="logo" href="one.html">🏠 SpacePlanner</a>
+  <button id="menuBtn">☰</button>
+  <ul class="nav-links">
+    <li><a href="one.html" >Home</a></li>
+    <li><a href="two.html" >Plan Room</a></li>
+    <li><a href="Uthree.html" class="active">Furniture</a></li>
+    <li><a href="four.html" >Inspiration</a></li>
+    <li><a href="five.html" >About</a></li>
+  </ul>
+  <div class="nav-right"><button id="themeBtn">🌙</button></div>
+</nav>
+<div class="container">
+ <h2 style="color: white;">🛋️ Select Furniture</h2><br>
+ <div class="shop">
+  <div class="card cats">
+   <b>Categories</b>
+   <button class="active" data-cat="All">All</button>
+   <button data-cat="Sofas">Sofas</button><button data-cat="Beds">Beds</button>
+   <button data-cat="Tables">Tables</button><button data-cat="Chairs">Chairs</button>
+   <button data-cat="Storage">Storage</button><button data-cat="Decor">Decor</button>
+  </div>
+
+  <div class="products" id="products"></div>
+  <div class="card">
+   <b>🛒 Your Cart</b>
+   <div id="cartList"></div><hr>
+   <p><b>Total: <span id="total">₹0</span></b></p>
+   <a class="btn pink" href="four.html">View Layout →</a>
+  </div>
+ </div>
+</div>
+<script src="script.js"></script></body></html>

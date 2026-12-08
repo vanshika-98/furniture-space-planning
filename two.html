@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan Room | SpacePlanner</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<nav>
+  <a class="logo" href="one.html">🏠 SpacePlanner</a>
+  <button id="menuBtn">☰</button>
+  <ul class="nav-links">
+    <li><a href="one.html" >Home</a></li>
+    <li><a href="two.html" class="active">Plan Room</a></li>
+    <li><a href="Uthree.html" >Furniture</a></li>
+    <li><a href="four.html" >Inspiration</a></li>
+    <li><a href="five.html" >About</a></li>
+  </ul>
+  <div class="nav-right"><button id="themeBtn">🌙</button></div>
+</nav>
+<div class="container two-col">
+ <div class="card">
+  <h2>📏 Room Dimensions</h2>
+  <p>Enter your room size and shape:</p>
+  <label>Length (in meters):<input type="number" id="length" step="0.1" value="5.0"></label>
+  <label>Width (in meters):<input type="number" id="width" step="0.1" value="3.5"></label>
+  <label>Room Shape:</label>
+  <div class="shapes">
+   <div class="shape" data-shape="Rectangle">▭<br>Rectangle</div>
+   <div class="shape" data-shape="Square">□<br>Square</div>
+   <div class="shape" data-shape="L-Shaped">⌐<br>L-Shaped</div>
+   <div class="shape" data-shape="Other">◇<br>Other</div>
+  </div>
+  <div class="area">Area: <span id="area">17.50</span> m²</div>
+  <a class="btn" href="Uthree.html">Next →</a>
+ </div>
+ <div class="img-box">🪟🪴</div>
+</div>
+<script src="script.js"></script></body></html>
